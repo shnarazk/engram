@@ -1,3 +1,9 @@
+## Note at 2026-11-28
+
+Recently, I've switched to a more modified version for 3x5 split keyboard called [35Engram-code](https://github.com/shnarazk/35Engram-code).
+
+----
+
 # Arno's Engram-2021 keyboard layout
 
 Engram-2021 is the first Engram key layout optimized for comfortable and efficient touch typing in English 
